@@ -6,9 +6,9 @@
  * installed in the background and the old cache is removed when it activates. Cache names carry
  * BASE, so builds served from different paths of one origin leave each other's caches alone.
  */
-const VERSION = "5dae70bfdffafda6";
+const VERSION = "d8ddffc9fe95666e";
 const BASE = "/titrate-app/";
-const PRECACHE = ["/titrate-app/","/titrate-app/assets/index-CH90Ftrc.js","/titrate-app/assets/index-CtoHA0v3.css","/titrate-app/icons/apple-touch-icon.png","/titrate-app/icons/icon-192.png","/titrate-app/icons/icon-512-maskable.png","/titrate-app/icons/icon-512.png","/titrate-app/index.html","/titrate-app/manifest.webmanifest"];
+const PRECACHE = ["/titrate-app/","/titrate-app/assets/index-DWI0HNSf.js","/titrate-app/assets/index-LaVu3MYb.css","/titrate-app/icons/apple-touch-icon.png","/titrate-app/icons/icon-192.png","/titrate-app/icons/icon-512-maskable.png","/titrate-app/icons/icon-512.png","/titrate-app/index.html","/titrate-app/manifest.webmanifest"];
 const PREFIX = `titrate:${BASE}:`;
 const CACHE = `${PREFIX}${VERSION}`;
 
